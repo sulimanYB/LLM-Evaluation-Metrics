@@ -1,0 +1,51 @@
+id,question,reference_answers,prediction,exact_match,token_f1
+572759665951b619008f8884,In what year did Massachusetts first require children to be educated in schools?,"['1852', '1852', '1852']",1852,1.0,1.0
+57296de03f37b3190047839e,When were stromules discovered?,"['1962', '1962', '1962']",1962,1.0,1.0
+5726d4a45951b619008f7f6c,Which artist who had a major influence on the Gothic Revival is represented in the V&A's British galleries?,"['Horace Walpole', 'Horace Walpole', 'Horace Walpole']",Horace Walpole,1.0,1.0
+572843304b864d1900164848,"In 1890, who did the university decide to team up with?","['several regional colleges and universities', 'Des Moines College, Kalamazoo College, Butler University, and Stetson University', 'Des Moines College, Kalamazoo College, Butler University, and Stetson University', 'Des Moines College, Kalamazoo College, Butler University, and Stetson University']",Chicago,0.0,0.0
+56d729180d65d21400198427,Who got a touchdown making the score 10-7?,"['Jonathan Stewart', 'Jonathan Stewart', 'Stewart']",Jonathan Stewart,1.0,1.0
+57274beff1498d1400e8f5e6,How many Examination Boards exist in India?,"['30', '30', '30']",30,1.0,1.0
+57274d905951b619008f87e3,Who started rumors in 2008 that ABC would sell its ten owned-and-operated stations?,"['Caris & Co.', 'Caris & Co.', 'Caris & Co.']",Caris & Co,1.0,1.0
+56bf1ae93aeaaa14008c951b,Which network broadcasted the 50th Super Bowl game? ,"['CBS', 'CBS', 'CBS']",CBS,1.0,1.0
+57264d9edd62a815002e8100,Why was this short termed organization created?,"['coordinate the response to the embargo', 'to coordinate the response to the embargo', 'to coordinate the response to the embargo', 'to coordinate the response to the embargo', 'to coordinate the response to the embargo']",to coordinate the response to the embargo,1.0,1.0
+5725c41eec44d21400f3d50b,What does LGM stands for?,"['Last Glacial Maximum', 'Last Glacial Maximum', 'Last Glacial Maximum']",Last Glacial Maximum,1.0,1.0
+56e20a3ae3433e140042324d,What is the paper written by Richard Karp in 1972 that ushered in a new era of understanding between intractability and NP-complete problems?,"['""Reducibility Among Combinatorial Problems""', 'Reducibility Among Combinatorial Problems', '""Reducibility Among Combinatorial Problems""']",Reducibility Among Combinatorial Problems,1.0,1.0
+572f59b4a23a5019007fc58a,What Lake in a German island Mainau receives a fraction of the Rhine's flow?,"['Lake Überlingen', 'Lake Überlingen', 'Lake Überlingen']",Lake Überlingen,1.0,1.0
+5727678e5951b619008f8973,What studio does ABC own at 1500 Broadway in NYC?,"['Times Square Studios', 'Times Square Studios', 'Times Square Studios']",Times Square Studios,1.0,1.0
+572867543acd2414000df9a1,How many fraternities are apart of the university?,"['fifteen', 'fifteen', 'fifteen']",fifteen,1.0,1.0
+57275f6ef1498d1400e8f709,At what address did Goldenson secure a new headquarters for ABC?,"['1330 Avenue of the Americas in Manhattan', '1330 Avenue of the Americas in Manhattan', '1330 Avenue of the Americas in Manhattan']",1330 Avenue of the Americas in Manhattan,1.0,1.0
+5730b255396df919000962b4,Who had established the Russian empire to its former glory prior to 1921?,"['Bolshevik leaders', 'Bolshevik leaders', 'Bolshevik leaders', 'Bolshevik leaders']",Bolshevik leaders,1.0,1.0
+57298ef11d0469140077952f,What does the Riemann hypothesis state the source of irregularity in the distribution of points comes from?,"['random noise', 'random noise', 'random noise', 'random noise']",random noise,1.0,1.0
+56f86966aef2371900626053,Which work of Luther's is effective in teaching children?,"['Small Catechism', 'Small Catechism', 'Small Catechism']",Small Catechism,1.0,1.0
+5728d5793acd2414000dffb7,How was the civil disobedience shown in Antigone?,"['obey her conscience rather than human law', 'She gives a stirring speech', 'She gives a stirring speech in which she tells him that she must obey her conscience rather than human law', 'a stirring speech', 'She gives a stirring speech in which she tells him that she must obey her conscience rather than human law']",defies Creon,0.0,0.0
+572684365951b619008f7540,Where do juvenile platyctenids live?,"['among the plankton', 'among the plankton', 'among the plankton']",among the plankton,1.0,1.0
+570d26efb3d812140066d493,How often are elections held for the Victorian Parliament?,"['every four years', 'every four years', 'four years']",November every four years,0.0,0.8571428571428571
+57378c9b1c456719005744a9,What magnetic and electric force acts on a charge?,"['unified electromagnetic', 'unified electromagnetic force', 'electromagnetic', 'unified electromagnetic force']",the magnetic force,0.0,0.4
+57286bb84b864d19001649c8,What kinds of growth did Kublai encourage?,"['commercial, scientific, and cultural', 'commercial, scientific, and cultural', 'commercial, scientific, and cultural']","commercial, scientific, and cultural",1.0,1.0
+5727f746ff5b5019007d9960,What was the name of the first episode of the new Doctor Who series?,"['Rose', 'Rose', 'Rose']",Rose,1.0,1.0
+5706074552bb8914006897d6,Each of the extended metropolitan areas has a population that exceeds what number?,"['five million', 'five million', 'five million']",five million,1.0,1.0
+5728f50baf94a219006a9e57,Why is giving a defiant speech sometimes more harmful for the individual?,"['lack of remorse', 'lack of remorse', 'the judge increased her sentence', 'statement suggested a lack of remorse']",mistreatment from government officials,0.0,0.0
+57309ef18ab72b1400f9c601,When were Joseph Schumpeter and Norman Angell at their most prolific writing period?,"['before World War I', 'World War I', 'before World War I', 'before World War I', 'before World War I,']",before World War I,1.0,1.0
+5727ec062ca10214002d99b9,How do competing businesses attract workers?,"['offering a higher wage', 'by offering a higher wage', 'offering a higher wage the best of their labor']",offering a higher wage the best of their labor,1.0,1.0
+56d99179dc89441400fdb56d,How many teams up to Super Bowl 50 have been to the championship game eight times?,"['four', 'four', 'four']",four,1.0,1.0
+5711607f2419e314009555cf,What plants create most electric power?,"['steam turbine', 'steam turbine', 'steam turbine plant', 'steam turbine plant']",steam turbine plant,1.0,1.0
+57266a15f1498d1400e8defa,The epidemic in Newcastle was the most what in any British city at the time?,"['devastating loss', 'devastating loss', 'devastating loss']",devastating loss,1.0,1.0
+570953a7efce8f15003a7e02,"What additional srevice did BSkyB offer besides Video on Demand that they claimed offered ""substantially more value""?","['HD channels', 'HD channels', 'HD channels']",HD channels,1.0,1.0
+56e1239acd28a01900c67641,Who did Tesla think would run the world of the future?,"['women', 'women', 'women']",Queen Bees,0.0,0.0
+57302efe04bcaa1900d772f9,What have many HT members graduated to joining?,"['terrorist groups', 'terrorist groups', 'terrorist groups']",terrorist groups,1.0,1.0
+5726e37ef1498d1400e8eed8,Approximately how many items are in the costume collection of the V&A?,"['over 14,000', 'over 14,000 outfits', 'over 14,000', 'over 14,000']","14,000",0.0,0.6666666666666665
+5725d662ec44d21400f3d688,Which park is home to the Fresno Chafffee Zoo?,"['Roeding Park', 'Roeding Park', 'Roeding Park']",Roeding Park,1.0,1.0
+57266e72f1498d1400e8df8d,The point at which different radiometric isotopes stop diffusing into and out of the crystal lattice is called what?,"['particular closure temperature', 'closure temperature', 'closure temperature']",closure temperature,1.0,1.0
+56e74faf00c9c71400d76f95,What could someone be investigated for?,"['allegations of professional misconduct', 'professional misconduct', 'professional misconduct']",professional misconduct,1.0,1.0
+5729d51d3f37b31900478592,What are examples of economic actors?,"['worker, capitalist/business owner, landlord', 'worker, capitalist/business owner, landlord', 'worker, capitalist/business owner, landlord']","worker, capitalist/business owner, landlord",1.0,1.0
+5728f2e26aef051400154898,What field involves the study of the immune system?,"['Immunology', 'Immunology', 'Immunology']",Immunology,1.0,1.0
+5729efab3f37b319004785cf,What are the phagocytes that are located in tissues in contact with the external environment called?,"['Dendritic cells', 'Dendritic cells', 'Dendritic cells']",Dendritic cells,1.0,1.0
+57266783f1498d1400e8de8a,What did the merchants of Newcastle plot to do to Timothy Dexter?,"['ruin him', 'ruin him', 'to ruin him']",ruin him,1.0,1.0
+56e0c0c7231d4119001ac379,What job did Tesla's father have in Gospic?,"['pastor', 'a pastor', 'pastor']",pastor,1.0,1.0
+56d70d240d65d21400198327,Which hotel did the Panthers stay at for the Super Bowl?,"['San Jose Marriott.', 'the San Jose Marriott', 'San Jose Marriott']",San Jose Marriott,1.0,1.0
+5733d3cb4776f419006612ed,What are other alternative names for French and Indian War?,"['Fourth Intercolonial War and the Great War for the Empire', 'Fourth Intercolonial War and the Great War for the Empire', 'Fourth Intercolonial War and the Great War for the Empire', 'Fourth Intercolonial War and the Great War for the Empire', 'the Fourth Intercolonial War and the Great War for the Empire']",the Fourth Intercolonial War and the Great War for the Empire,1.0,1.0
+5705f7c875f01819005e77df,"Outside of its use of automobiles, what else is southern California famous for using?","['highways', 'highways']",highways,1.0,1.0
+572680865951b619008f74e9,What was the last name of the designers of Newcastle's library?,"['Green', 'Green', 'John and Benjamin Green']",John and Benjamin Green,1.0,1.0
+5725d79e89a1e219009abf90,How many people were on the test flight of the AS-206?,"['unmanned', 'unmanned', 'unmanned', 'unmanned']","AS-207/208, or AS-278",0.0,0.0
+570603c475f01819005e7884,What is the state average growth rate?,"['10.0%', '10.0%', '10.0%']",10.0%,1.0,1.0
+57264fe65951b619008f6fa4,When was the study on sequenced Y genomes published?,"['October 2011', 'October 2011', 'October 2011']",October 2011,1.0,1.0
